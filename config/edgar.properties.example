@@ -1,0 +1,9 @@
+# Copy this file to config/edgar.properties and set a real SEC-compliant value.
+sec.user_agent=Your Company Name admin@example.com
+
+# SEC currently limits automated traffic to no more than 10 requests per second.
+# The default is 8 if this property is omitted.
+sec.rate_limit_per_second=8
+
+# Optional. Use this if your Java trust store is missing a required CA bundle.
+# sec.ca_bundle=/absolute/path/to/cacert.pem
